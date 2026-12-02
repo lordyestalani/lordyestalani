@@ -13,7 +13,14 @@ I build data pipelines and small applications to learn how data moves from sourc
 | [Olist Databricks Medallion Pipeline](https://github.com/lordyestalani/Simple-Olist-Databricks-Medallion-Pipeline) | Backfills orders by month and tracks late deliveries by customer state. | ![Databricks Jobs][tech-databricks-jobs] ![Spark SQL][tech-spark-sql] ![Delta Lake][tech-delta-lake] | Repeatable Delta loads and reconciliation across data layers. |
 | [Olist Sales and Freight Pipeline](https://github.com/lordyestalani/Simple-Olist-DuckDB-Medallion-Pipeline) | Builds monthly sales and freight reports from Olist e-commerce data. | ![DuckDB SQL][tech-duckdb-sql] ![Parquet][tech-parquet]<br>![Apache Airflow][tech-apache-airflow] ![Power BI][tech-power-bi] | Local analytics, join cardinality, and dashboard validation. |
 
+## Active Development
+
+| Project | Tech Stack | Current Focus |
+| --- | --- | --- |
+| [Reviewie](https://github.com/lordyestalani/reviewie-app) | ![Svelte][tech-svelte] ![TypeScript][tech-typescript]<br>![Cloudflare Workers][tech-cloudflare-workers] ![Workers AI][tech-workers-ai] | Turning PDF readings into study cards and quizzes with source citations, and testing the setup from a clean checkout. |
+
 [tech-apache-airflow]: https://img.shields.io/badge/Apache%20Airflow-E6E6E6?style=flat-square&logo=apacheairflow&logoColor=black
+[tech-cloudflare-workers]: https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=black
 [tech-databricks-jobs]: https://img.shields.io/badge/Databricks%20Jobs-FF3621?style=flat-square&logo=databricks&logoColor=white
 [tech-dbt]: https://img.shields.io/badge/dbt-FF694B?style=flat-square
 [tech-delta-lake]: https://img.shields.io/badge/Delta%20Lake-003B5C?style=flat-square
@@ -25,3 +32,6 @@ I build data pipelines and small applications to learn how data moves from sourc
 [tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
 [tech-react]: https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black
 [tech-spark-sql]: https://img.shields.io/badge/Spark%20SQL-E25A1C?style=flat-square&logo=apachespark&logoColor=white
+[tech-svelte]: https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white
+[tech-typescript]: https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white
+[tech-workers-ai]: https://img.shields.io/badge/Workers%20AI-BF5700?style=flat-square
